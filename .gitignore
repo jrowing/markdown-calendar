@@ -1,0 +1,15 @@
+.DS_Store
+.build/
+.swiftpm/
+build/
+DerivedData/
+*.xcuserstate
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+xcuserdata/
+*.swp
+# Build artifacts
+*.app/
+*.dmg
+.dmg-staging/
+.tmp-*.dmg
